@@ -1,0 +1,19 @@
+# Зависимости
+node_modules/
+
+# Файлы с данными
+*.json
+!package.json
+
+# Конфигурации
+.env
+*.config.js
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# Логи
+*.log
+npm-debug.log*
